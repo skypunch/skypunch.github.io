@@ -86,6 +86,18 @@
 
     footer p + p { margin-top: 0.4rem; }
 
+    .commands {
+      max-width: 40rem;
+      margin: 1.5rem auto 0;
+      padding: 1.25rem 1.5rem;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 6px;
+      font-family: ui-monospace, Menlo, Consolas, monospace;
+      font-size: 0.76rem;
+      line-height: 1.8;
+      overflow-x: auto;
+    }
+
     @media (max-width: 480px) {
       body { padding: 58vh 0.75rem 1rem; --pad: 1.5rem; }
     }
@@ -131,6 +143,12 @@
     </footer>
 
   </div>
+
+  <pre class="commands">git clone https://github.com/tailscale-dev/deck-tailscale.git ~/deck-tailscale
+cd ~/deck-tailscale
+sudo bash tailscale.sh
+source /etc/profile.d/tailscale.sh
+sudo tailscale up --qr --operator=deck --accept-routes</pre>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
